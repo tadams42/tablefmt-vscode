@@ -10,6 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
+      id-token: write # OIDC token for trusted publishing (Marketplace and Open VSX)
 
     steps:
       - uses: actions/checkout@v7
@@ -36,6 +37,10 @@ jobs:
           files: '*.vsix'
 
       - name: Publish to VS Code Marketplace
-        env:
-          VSCE_PAT: ${{ secrets.VSCE_PAT }}
-        run: npx vsce publish --packagePath *.vsix
+        run: npx vsce publish --oidc --packagePath *.vsix
+
+      - name: Publish to Open VSX
+        # TODO: drop once the tadams42 namespace claim is approved
+        # (https://github.com/EclipseFdn/open-vsx.org/issues/17150)
+        continue-on-error: true
+        run: npx ovsx publish *.vsix --trusted-publishing
