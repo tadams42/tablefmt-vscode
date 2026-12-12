@@ -1,5 +1,10 @@
 # Changelog
 
+## [0.3.2]
+
+- Build: releases publish to the VS Code Marketplace and Open VSX via
+  trusted publishing (OIDC) instead of a personal access token
+
 ## [0.3.1]
 
 - Fix: `Data to table` honours CSV quoting — a `"..."` field may contain the
