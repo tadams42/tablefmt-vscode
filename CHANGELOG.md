@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.3.3]
+
+- Docs: README shows VS Code Marketplace and Open VSX badges
+- Build: the release workflow can be re-run by hand; it skips versions that
+  are already published
+
 ## [0.3.2]
 
 - Build: releases publish to the VS Code Marketplace and Open VSX via
