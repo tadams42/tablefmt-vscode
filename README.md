@@ -1,5 +1,8 @@
 # tablefmt for VS Code
 
+[![VS Code Marketplace](https://vsmarketplacebadges.dev/version/tadams42.tadams42-tablefmt.svg?label=VS%20Code%20Marketplace)](https://marketplace.visualstudio.com/items?itemName=tadams42.tadams42-tablefmt)
+[![Open VSX](https://img.shields.io/open-vsx/v/tadams42/tadams42-tablefmt?label=Open%20VSX)](https://open-vsx.org/extension/tadams42/tadams42-tablefmt)
+
 Convert delimited data (CSV, TSV, pipe-separated) into formatted tables, re-align existing ones, and convert between 12 styles — Markdown, RST, AsciiDoc, Jira, Org-mode, plain ASCII, and Unicode box-drawing.
 
 <video src="https://github.com/user-attachments/assets/79a33bf2-b4e1-4900-9837-8ad71f905977" autoplay loop muted playsinline width="100%">
